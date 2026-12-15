@@ -1,5 +1,7 @@
 # Claude Code lokale data (sessies, geheugen, tool-output)
-.claude/
+.claude/*
+# ... behalve de skills, zodat ook cloudsessies ze hebben
+!.claude/skills/
 
 # OS-rommel
 .DS_Store

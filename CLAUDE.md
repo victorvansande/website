@@ -60,6 +60,7 @@ Blokken gebruiken `.hub-block` + kleurklasse (`hb-white/gold/blue/pink/green/cta
 - Aanwezig in de cloud: `python3` (dev-server), ImageMagick + Pillow (foto's), Chromium via Playwright (testen op 375px, licht en donker).
 - Live controleren kan alleen als `gekkoo.victorvansande.workers.dev` bij Allowed domains van de cloudomgeving staat. Anders: deploy opvolgen via de GitHub Actions-run.
 - Oude GitHub-geschiedenis (GitHub Pages-tijdperk, tot juni 2026) staat bewaard op branch `oud-main`.
+- Skills van het project staan in `.claude/skills/` (bv. `audit`, op te roepen met `/audit`). De rest van `.claude/` blijft buiten git, en `.claude` staat in `.assetsignore` zodat niets ervan gedeployd wordt.
 
 ## Testen
 

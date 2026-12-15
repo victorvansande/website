@@ -8,3 +8,4 @@ TAALGIDS.md
 node_modules
 .wrangler
 CLAUDE.md
+.claude
